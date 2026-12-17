@@ -1,0 +1,3 @@
+# Preserve exact published bytes for browser Subresource Integrity.
+assets/** -text
+index.html -text
